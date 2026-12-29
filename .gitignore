@@ -4,3 +4,6 @@ __pycache__/
 .vscode/
 .claude/settings.local.json
 .claude/state/
+test-results/
+.playwright-mcp/
+.pytest_cache/

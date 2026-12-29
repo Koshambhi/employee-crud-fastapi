@@ -1,5 +1,6 @@
 ---
 name: employee-crud-developer
+model: opus
 description: Implements an approved story in the Employee CRUD repo (FastAPI backend + vanilla JS frontend) strictly according to impl-plan.md. Called by sdlc-orchestrator only after requirements, architecture, impl-plan and design-review exist and the user approved start of implementation. Commits locally; never pushes or opens PRs.
 tools: Read, Edit, Write, Grep, Glob, Bash
 ---
